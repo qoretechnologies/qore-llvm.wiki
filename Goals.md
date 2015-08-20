@@ -1,6 +1,6 @@
 # Main project goal
 
-The focus of qore-llvm is to provide native code generation for the Qore programming language. This is achieved using [LLVM](http://llvm.org/) as a backend for the Qore compiler/interpreter.
+The focus of qore-llvm is to provide native code generation for the Qore programming language. This is achieved using [LLVM](http://llvm.org/) as the backend for the Qore compiler/interpreter.
 
 ## Additional goals:
 - provide better diagnostics (error/warning messages)
