@@ -57,4 +57,4 @@ Do not include unnecessary headers.
 # Code quality
 
 ## Warnings are errors
-Period.
+
