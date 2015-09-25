@@ -6,8 +6,8 @@ Note: Productions marked with an X are temporary and not part of the Qore langua
 Legend: Nonterminals are links, e.g. [block][], terminals are written in typewriter font, e.g. `Identifier`, literal terminals (keywords and symbols) are bold, e.g. __`catch`__.
 
 ### Table of content
-   Group    | Nonterminals
-------------|--------------
+ Group      | Nonterminals
+:-----------|:-------------
 Program     | [program][]
 Statements  | [statements][] [block][] [statement][]
 Expressions | [exp][] [assignment][] [additiveExpr][] [prefixExpr][] [primaryExpr][]
@@ -15,7 +15,7 @@ Expressions | [exp][] [assignment][] [additiveExpr][] [prefixExpr][] [primaryExp
 ### Productions
 #### Program
 ##### <a name="program"></a>
-   | program
+ X | program
 :-:|:-------
  X | ➜ [statements][]
 
