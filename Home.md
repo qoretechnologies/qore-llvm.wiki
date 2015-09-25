@@ -9,3 +9,4 @@ This project (qore-llvm) aims to enhance **Qore** with JIT support using [LLVM](
 - [[Project structure]]
 - [[Coding style]]
 - [[Building]]
+- [[Grammar]]
