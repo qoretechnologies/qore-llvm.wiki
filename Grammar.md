@@ -38,8 +38,8 @@ Expressions | [exp][] [assignment][] [additiveExpr][] [prefixExpr][] [primaryExp
  X | ➜ __`;`__
    | ➜ [exp][] __`;`__
    | ➜ [block][]
-   | ➜ __`if`__ `(` [exp][] ) [statement][]
-   | ➜ __`if`__ `(` [exp][] ) [statement][] __`else`__ [statement][]
+   | ➜ __`if`__ __`(`__ [exp][] __`)`__ [statement][]
+   | ➜ __`if`__ __`(`__ [exp][] __`)`__ [statement][] __`else`__ [statement][]
    | ➜ __`try`__ [statement][] __`catch`__ __`(`__ `Identifier` __`)`__ [statement][]
 
 #### Expressions
